@@ -5,8 +5,8 @@ under it write the code. I decide what gets made and whether it is good enough.
 
 Most of that work is private because it grew up around my own life. This part is not:
 
-**[thumbready](https://github.com/Rooshosh/thumbready)** checks a website in real iPhone Safari, with real touches and the real
-keyboard, and shows what got in the way.
+**[thumbready](https://github.com/Rooshosh/thumbready)** checks a website in real iOS Safari, in a simulator, with real touches and the
+software keyboard, and shows what got in the way.
 
 **Also here**
 
