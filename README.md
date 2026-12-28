@@ -5,6 +5,9 @@ under it write the code. I decide what gets made and whether it is good enough.
 
 Most of that work is private because it grew up around my own life. This part is not:
 
+**[pointsay](https://github.com/Rooshosh/pointsay)** lets you talk about your web page while you click on what you mean. Your coding agent gets
+the words, with the exact element and source file behind every "this".
+
 **[thumbready](https://github.com/Rooshosh/thumbready)** checks a website in real iOS Safari, in a simulator, with real touches and the
 software keyboard, and shows what got in the way.
 
