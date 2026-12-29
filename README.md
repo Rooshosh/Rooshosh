@@ -8,6 +8,9 @@ Most of that work goes into Jarvis, the system I live with, and it is private be
 **[pointsay](https://github.com/Rooshosh/pointsay)** lets you talk about your web page while you click on what you mean. Your coding agent gets
 the words, with the exact element and source file behind every "this".
 
+**[shortwire](https://github.com/Rooshosh/shortwire)** lets your agent use your iPhone through Apple's Shortcuts: set an alarm, add a reminder, ask
+you a question. The phone can have something else on its screen.
+
 **[thumbready](https://github.com/Rooshosh/thumbready)** checks a website in real iOS Safari, in a simulator, with real touches and the
 software keyboard, and shows what got in the way.
 
